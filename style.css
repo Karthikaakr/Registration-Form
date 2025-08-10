@@ -1,0 +1,25 @@
+.form-alignment{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 20px 25px 40px 16px rgba(243, 44, 144, 0.2);
+    width: 50%;
+    margin-left:25% ;
+    margin-top: 50px;
+}
+form h1{
+    margin-top: 20px;
+}
+.btn1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    color: blue;
+    border: none;
+    padding: 10px;
+}
+.btn1:hover{
+    background-color: blue  ;
+    border-radius: 20px;
+    color:white;
+}
